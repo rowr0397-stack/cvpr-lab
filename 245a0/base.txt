@@ -1,0 +1,15 @@
+activate virtual environment
+..\tensorflow-env\Scripts\Activate.ps1
+
+opencv
+python -m pip install opencv-python
+python -c "import cv2; print(cv2.__version__)"
+
+tensorflow
+python -m pip install tensorflow
+python -c "import tensorflow as tf; print(tf.__version__)"
+
+pytorch
+python -m pip install torch torchvision torchaudio
+python -c "import torch; print(torch.__version__)"
+python -c "import torch; print(torch.cuda.is_available())"
